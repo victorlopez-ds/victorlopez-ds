@@ -60,7 +60,7 @@
 | [**Push-up Video Classification**](https://github.com/victorlopez-ds/push-up-video-classification) | Clasificación de vídeos de flexiones según la técnica de ejecución. | `Computer Vision` |
 | [**House Price Prediction (Seattle)**](https://github.com/victorlopez-ds/house-price-prediction-seattle) | Predicción del precio de viviendas en Seattle. | `Regression` |
 | [**Twitch Statistical Analysis**](https://github.com/victorlopez-ds/twitch-multivariate-statistical-analysis) | Análisis multivariante del top 1000 de canales de Twitch (2019-2020). | `Statistics` |
-| [**Reddit Analysis (PLNE)**](https://github.com/victorlopez-ds/plne-reddit-analysis) | Análisis y optimización aplicada a datos de Reddit. | `Optimization` |
+| [**Reddit Analysis (PLNE)**](https://github.com/victorlopez-ds/plne-reddit-analysis) | Análisis de texto a partir de comentarios de Reddit. | `NLP` |
 
 ---
 
